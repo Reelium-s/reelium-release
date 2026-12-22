@@ -5,7 +5,7 @@
 - **User guide (English):** <https://reelium-s.github.io/reelium-docs/en/> · [Quick start](https://reelium-s.github.io/reelium-docs/en/start/) · [Docker and servers](https://reelium-s.github.io/reelium-docs/en/start/docker) · [Update](https://reelium-s.github.io/reelium-docs/en/data/update)
 - **Download:** [files and SHA-256 values](https://reelium-s.github.io/reelium-docs/en/download) or the [Releases](../../releases) of this repository. The current version is a **public preview (pre-release)**.
 - **Systems:** Windows 11 x64 (primary); macOS on Apple silicon, Linux x64/ARM64 and Docker amd64/arm64 (preview). The files are not code-signed or notarized. [What has and has not been checked](https://reelium-s.github.io/reelium-docs/en/support/limits)
-- **Languages:** English and Korean. A new installation opens in Korean; [choose English](https://reelium-s.github.io/reelium-docs/en/start/setup#language) at the top right.
+- **Languages:** English and Korean. The interface opens in the language of your browser, or in English if Reelium does not have it. [Change the language](https://reelium-s.github.io/reelium-docs/en/start/setup#language)
 - **Tags:** `v…` is Reelium, `cli-v…` is the optional [Reelium CLI](https://reelium-s.github.io/reelium-docs/en/cli/). Their versions are separate.
 
 This repository is for distribution only and **does not contain the source code of the product.** Reelium is software for managing video material that a person owns, and some features support adult video material. Follow the law and the terms that apply when you use third-party content and services.
