@@ -4,8 +4,8 @@
 
 - 제품 소개와 사용자 가이드: <https://reelium-s.github.io/reelium-docs/>
 - 내려받기: 이 저장소의 [Releases](../../releases). 지금은 **공개 프리뷰(Pre-release)** 입니다.
-- 지원 환경: Windows 11 x64, 포터블 ZIP. 코드 서명이 없습니다.
-- 처음 설치: [빠른 시작](https://reelium-s.github.io/reelium-docs/start/) · 업데이트: [업데이트 안내](https://reelium-s.github.io/reelium-docs/data/update)
+- 지원 환경: Windows 11 x64(기본 지원), macOS Apple 실리콘·Linux x64/ARM64·Docker amd64/arm64(프리뷰). 코드 서명과 Apple 공증이 없습니다. [확인한 환경과 제한](https://reelium-s.github.io/reelium-docs/support/limits)
+- 처음 설치: [빠른 시작](https://reelium-s.github.io/reelium-docs/start/) · [서버와 Docker](https://reelium-s.github.io/reelium-docs/start/docker) · 업데이트: [업데이트 안내](https://reelium-s.github.io/reelium-docs/data/update)
 
 Reelium은 개인이 보유한 영상 자료를 관리하는 소프트웨어입니다. 일부 기능은 성인 대상 영상 자료의 관리를 지원하며, Reelium은 영상 콘텐츠 자체를 제공하거나 배포하지 않습니다. 제3자 콘텐츠와 서비스는 관련 법령과 각 이용 조건을 지켜 사용하세요.
 
