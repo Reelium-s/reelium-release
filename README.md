@@ -4,6 +4,7 @@
 
 - 제품 소개와 사용자 가이드: <https://reelium-s.github.io/reelium-docs/>
 - 내려받기: 이 저장소의 [Releases](../../releases). 지금은 **공개 프리뷰(Pre-release)** 입니다.
+- 태그 구분: `v…`는 Reelium 본체, `cli-v…`는 선택 도구인 [Reelium CLI](https://reelium-s.github.io/reelium-docs/cli/)입니다. 두 제품의 버전은 서로 다릅니다.
 - 지원 환경: Windows 11 x64(기본 지원), macOS Apple 실리콘·Linux x64/ARM64·Docker amd64/arm64(프리뷰). 코드 서명과 Apple 공증이 없습니다. [확인한 환경과 제한](https://reelium-s.github.io/reelium-docs/support/limits)
 - 처음 설치: [빠른 시작](https://reelium-s.github.io/reelium-docs/start/) · [서버와 Docker](https://reelium-s.github.io/reelium-docs/start/docker) · 업데이트: [업데이트 안내](https://reelium-s.github.io/reelium-docs/data/update)
 
