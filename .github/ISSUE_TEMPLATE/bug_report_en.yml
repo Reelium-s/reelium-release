@@ -1,0 +1,113 @@
+name: 'Bug report (English)'
+description: 'Something does not work as it should'
+labels: [bug, needs-triage]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This post is public.** Never include video files, real titles, performer names, codes, cover images, personal folder paths, passwords, API keys, tokens, playback addresses, settings files, databases or backup ZIPs. Use made-up examples and cover private details in logs and screenshots.
+
+        Questions belong in [Discussions](https://github.com/Reelium-s/reelium-release/discussions/categories/q-a). Report a security problem [privately](https://github.com/Reelium-s/reelium-release/security/advisories/new).
+  - type: dropdown
+    id: product
+    attributes:
+      label: 'Product'
+      options:
+        - 'Reelium'
+        - 'Reelium CLI'
+        - 'Website or documentation'
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 'Version'
+      description: 'Reelium: Settings > System. CLI: `reelium-cli version`. Write N/A for the website.'
+      placeholder: '0.30.3-rc.1'
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 'System'
+      options:
+        - 'Windows'
+        - 'macOS'
+        - 'Linux'
+        - 'Docker'
+        - 'Other or not applicable'
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: 'Details of the system'
+      description: 'Operating system version, processor (x64 or ARM64), how it runs (regular, headless), browser and player.'
+      placeholder: 'Windows 11 x64, Chrome, PotPlayer'
+    validations:
+      required: false
+  - type: textarea
+    id: problem
+    attributes:
+      label: 'What is wrong'
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 'Steps to reproduce'
+      placeholder: |-
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 'What you expected'
+    validations:
+      required: false
+  - type: textarea
+    id: actual
+    attributes:
+      label: 'What happened instead'
+      description: 'The exact words on the screen help most.'
+    validations:
+      required: true
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: 'How often'
+      options:
+        - 'Always'
+        - 'Sometimes'
+        - 'Once'
+        - 'Not sure'
+    validations:
+      required: false
+  - type: dropdown
+    id: impact
+    attributes:
+      label: 'How bad is it'
+      options:
+        - 'I cannot use it'
+        - 'A main feature is affected'
+        - 'There is a way around it'
+        - 'Minor'
+    validations:
+      required: false
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 'Log lines or screenshots'
+      description: 'Only the lines that matter, with private details removed. No whole logs, no original files, no backups.'
+    validations:
+      required: false
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 'Before you post'
+      options:
+        - label: 'I removed file names, titles, codes, performer names, paths, keys and other private details from the text and the attachments.'
+          required: true

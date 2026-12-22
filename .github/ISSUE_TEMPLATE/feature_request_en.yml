@@ -1,0 +1,52 @@
+name: 'Feature request (English)'
+description: 'Suggest a feature or an improvement'
+labels: [enhancement, needs-triage]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This post is public.** Never include video files, real titles, performer names, codes, cover images, personal folder paths, passwords, API keys, tokens, playback addresses, settings files, databases or backup ZIPs. Use made-up examples and cover private details in logs and screenshots.
+
+        Questions belong in [Discussions](https://github.com/Reelium-s/reelium-release/discussions/categories/q-a). Report a security problem [privately](https://github.com/Reelium-s/reelium-release/security/advisories/new).
+  - type: dropdown
+    id: product
+    attributes:
+      label: 'Product'
+      options:
+        - 'Reelium'
+        - 'Reelium CLI'
+        - 'Website or documentation'
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 'What is inconvenient or missing'
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 'What you would like to happen'
+    validations:
+      required: true
+  - type: textarea
+    id: alternative
+    attributes:
+      label: 'What you do instead today'
+    validations:
+      required: false
+  - type: textarea
+    id: references
+    attributes:
+      label: 'Anything else'
+      description: 'Made-up examples or covered screenshots only.'
+    validations:
+      required: false
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 'Before you post'
+      options:
+        - label: 'I removed file names, titles, codes, performer names, paths, keys and other private details from the text and the attachments.'
+          required: true

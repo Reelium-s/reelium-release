@@ -1,0 +1,52 @@
+name: '기능 제안 (한국어)'
+description: '새 기능이나 개선을 제안합니다'
+labels: [enhancement, needs-triage]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **이 글은 누구나 볼 수 있습니다.** 영상 파일, 실제 작품 제목·배우 이름·품번·표지 이미지, 개인 폴더 경로, 비밀번호, API 키, 토큰, 재생 주소, 설정 파일, DB, 백업 ZIP을 올리지 마세요. 지어낸 예시를 쓰고, 로그와 화면 캡처에서 개인 정보를 가려 주세요.
+
+        사용법 질문은 [Discussions](https://github.com/Reelium-s/reelium-release/discussions/categories/q-a)에, 보안 문제는 [비공개 신고](https://github.com/Reelium-s/reelium-release/security/advisories/new)로 보내 주세요.
+  - type: dropdown
+    id: product
+    attributes:
+      label: '대상'
+      options:
+        - 'Reelium'
+        - 'Reelium CLI'
+        - '웹사이트 또는 문서'
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: '불편하거나 부족한 점'
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: '원하는 동작'
+    validations:
+      required: true
+  - type: textarea
+    id: alternative
+    attributes:
+      label: '지금은 어떻게 하고 있나요'
+    validations:
+      required: false
+  - type: textarea
+    id: references
+    attributes:
+      label: '그 밖의 자료'
+      description: '지어낸 예시나 가린 화면만 넣어 주세요.'
+    validations:
+      required: false
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: '올리기 전에 확인'
+      options:
+        - label: '본문과 첨부에서 파일 이름, 제목, 품번, 배우 이름, 경로, 키 등 개인 정보를 지웠습니다.'
+          required: true

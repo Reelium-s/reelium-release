@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question / 사용 질문
+    url: https://github.com/Reelium-s/reelium-release/discussions/categories/q-a
+    about: Ask how to use Reelium in Discussions. / 사용법은 Discussions의 Q&A에서 물어봐 주세요.
+  - name: Security vulnerability / 보안 취약점
+    url: https://github.com/Reelium-s/reelium-release/security/advisories/new
+    about: Report it privately, not in a public issue. / 공개 이슈 대신 비공개로 신고해 주세요.
+  - name: Help pages / 사용자 지원 안내
+    url: https://reelium-s.github.io/reelium-docs/en/support/feedback
+    about: Guide, FAQ and what never to post. / 가이드와 FAQ, 올리면 안 되는 것. 한국어는 페이지 위의 언어 메뉴에서 고릅니다.
