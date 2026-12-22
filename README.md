@@ -1,5 +1,19 @@
 # Reelium
 
+**A self-hosted JAV collection manager.** Reelium reads the code in each file name, groups your videos into works, and adds titles and performers so you can find them again. It runs on your own computer. It does not provide or download videos.
+
+- **User guide (English):** <https://reelium-s.github.io/reelium-docs/en/> · [Quick start](https://reelium-s.github.io/reelium-docs/en/start/) · [Docker and servers](https://reelium-s.github.io/reelium-docs/en/start/docker) · [Update](https://reelium-s.github.io/reelium-docs/en/data/update)
+- **Download:** [files and SHA-256 values](https://reelium-s.github.io/reelium-docs/en/download) or the [Releases](../../releases) of this repository. The current version is a **public preview (pre-release)**.
+- **Systems:** Windows 11 x64 (primary); macOS on Apple silicon, Linux x64/ARM64 and Docker amd64/arm64 (preview). The files are not code-signed or notarized. [What has and has not been checked](https://reelium-s.github.io/reelium-docs/en/support/limits)
+- **Languages:** English and Korean. A new installation opens in Korean; [choose English](https://reelium-s.github.io/reelium-docs/en/start/setup#language) at the top right.
+- **Tags:** `v…` is Reelium, `cli-v…` is the optional [Reelium CLI](https://reelium-s.github.io/reelium-docs/en/cli/). Their versions are separate.
+
+This repository is for distribution only and **does not contain the source code of the product.** Reelium is software for managing video material that a person owns, and some features support adult video material. Follow the law and the terms that apply when you use third-party content and services.
+
+License: [LICENSE](LICENSE) and [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt)
+
+## 한국어
+
 내 PC에 두는 개인용 영상 라이브러리입니다. 이 저장소는 배포 전용이며 **제품 소스코드는 들어 있지 않습니다.**
 
 - 제품 소개와 사용자 가이드: <https://reelium-s.github.io/reelium-docs/>
